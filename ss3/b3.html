@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>thông tin sinh viên</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h2>thông tin sinh viên</h2>
+    <form>
+        <table border="0" cellpadding="5" cellspacing="0">
+            <tr>
+                <td><label for="">họ và tên:</label></td>
+                <td><input type="text" name="name"></td>
+            </tr>
+            <tr>
+                <td><label for="">email:</label></td>
+                <td><input type="email" name="email"></td>
+            </tr>
+            <tr>
+                <td><label for="">ngày sinh đầy đủ</label></td>
+                <td><input type="date" name="birth"></td>
+            </tr>
+            <tr>
+                <td><label for="">giới tính</label></td>
+                <td>
+                    <input type="radio" name="gender" value="male"><label for="male">Nam</label>
+                    <input type="radio" name="gender" value="female"><label for="female">Nữ</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="">số điện thoại:</label></td>
+                <td><input type="tel" name="phone"></td>
+            </tr>
+            <tr>
+                <td><label for="">chuyên ngành:</label></td>
+                <td><input type="text" name="major"></td>
+            </tr>
+            <tr>
+                <td><label for="">năm nhập học</label></td>
+                <td><input type="number" name="year"></td>
+            </tr>
+            <tr>
+                <td><label for="">điểm GPA</label></td>
+                <td><input type="number" name="gpa"></td>
+            </tr>
+            <tr>
+                <td><label for="">địa chỉ</label></td>
+                <td><textarea type="text" name="address"></textarea></td>
+            </tr>
+            <tr>
+                <td><label for="">lớp học</label></td>
+                <td><select name="class">
+                    <option value="lớp 1">lớp 1</option>
+                    <option value="lớp 2">lớp 2</option>
+                    <option value="lớp 3">lớp 3</option>
+            </tr>
+            <tr>
+                <td><label for="">ngày đăng ký học</label></td>
+                <td><input type="date" name="reg_date"></td>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="submit" value="gửi thông tin"></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

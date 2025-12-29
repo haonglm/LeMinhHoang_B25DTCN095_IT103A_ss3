@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>đơn đăng ký thành viên nhóm kín hội khăn giấy ướt</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <form>
+        <table>
+            <tr>
+                <td><label for="">họ và tên:</label></td>
+                <td><input type="text" name="name"></td>
+            </tr>
+            <tr>
+                <td><label for="">ngày sinh:</label></td>
+                <td><input type="date" name="birth"></td>
+            </tr>
+            <tr>
+                <td><label for="">giới tính:</label></td>
+                <td>
+                    <input type="radio" name="gender" value="male"><label for="male">Nam</label>
+                    <input type="radio" name="gender" value="female"><label for="female">Nữ</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="">số điện thoại:</label></td>
+                <td><input type="text" name="phone"></td>
+            </tr>
+            <tr>
+                <td><label for="">email:</label></td>
+                <td><input type="email" name="email"></td>
+            </tr>
+            <tr>
+                <td><label for="">địa chỉ:</label></td>
+                <td><textarea name="address"></textarea></td>
+            </tr>
+            <tr>
+                <td><label for="">vai trò trong nhóm:</label></td>
+                <td><select name="role">
+                    <option value="member" selected>thành viên</option>
+                    <option value="admin">quản trị viên</option>
+                    <option value="moderator">điều hành viên</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td><label for="">sở thích:</label></td>
+                <td><input type="text" name="hobbies"></td>
+            </tr>
+            <tr>
+                <td><label for="">kỹ năng:</label></td>
+                <td><textarea name="skills"></textarea></td>
+            </tr>
+            <tr>
+                <td><label for="">thời gian rảnh:</label></td>
+                <td>
+                    <input type="checkbox" name="morning" value="morning">sáng</input>
+                    <input type="checkbox" name="afternoon" value="afternoon">chiều</input>
+                    <input type="checkbox" name="evening" value="evening">tối</input>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="">lý do tham gia nhóm:</label></td>
+                <td><textarea name="reason"></textarea></td>
+            </tr>
+            <tr>
+                <td><label for="">màu yêu thích:</label></td>
+                <td><input type="color" name="favorite_color" value="#000000"></td>
+            </tr>
+            <tr>
+                <td><label for="">đăng ký nhận bản tin:</label></td>
+                <td><input type="checkbox" name="newsletter">có</td>
+            </tr>
+            <tr>
+                <td><label for="">nhận thông báo qua email:</label></td>
+                <td><input type="radio" name="email_notifications" value="email">Email
+                    <input type="radio" name="email_notifications" value="sms">SMS
+                </td>
+            </tr>
+            <tr>
+                <td><input type="submit" value="đăng ký thành viên"></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

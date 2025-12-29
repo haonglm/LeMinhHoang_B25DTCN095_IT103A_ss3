@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>trang đăng ký hội viên</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <form>
+        <table border="0" cellspacing="0">
+            <tr>
+                <td><label for="">họ và tên:</label></td>
+                <td><input type="text" name="name"></td>
+            </tr>
+            <tr>
+                <td><label for="">ngày sinh:</label></td>
+                <td><input type="date" name="birth"></td>
+            </tr>
+            <tr>
+                <td><label for="">giới tính:</label></td>
+                <td>
+                    <input type="radio" name="gender" value="male"><label for="male">Nam</label>
+                    <input type="radio" name="gender" value="female"><label for="female">Nữ</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="">số điện thoại:</label></td>
+                <td><input type="text" name="phone"></td>
+            </tr>
+            <tr>
+                <td><label for="">email:</label></td>
+                <td><input type="email" name="email"></td>
+            </tr>
+            <tr>
+                <td><label for="">tên công ty:</label></td>
+                <td><input type="text" name="company"></td>
+            </tr>
+            <tr>
+                <td><label for="">vai trò trong công ty:</label></td>
+                <td><select name="role">
+                    <option value="ceo">giám đốc điều hành(CEO)</option>
+                    <option value="member">thành viên</option>
+                    <option value="admin">quản trị viên</option>
+                    <option value="moderator">điều hành viên</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td><label for="">quy mô công ty:</label></td>
+                <td><select name="company_size">
+                    <option value="small">doanh nghiệp nhỏ</option>
+                    <option value="medium">doanh nghiệp trung bình</option>
+                    <option value="large">doanh nghiệp lớn</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td><label for="">ngành nghề công ty:</label></td>
+                <td><input type="text" name="industry"></td>
+            </tr>
+            <tr>
+                <td><label for="">lý do tham gia câu lạc bộ:</label></td>
+                <td><textarea name="reason"></textarea></td>
+            </tr>
+            <tr>
+                <td><label for="">kinh nghiệm lãnh đạo:</label></td>
+                <td><textarea name="leadership_experience"></textarea></td>
+            </tr>
+            <tr>
+                <td><label for="">mục tiêu khi tham gia câu lạc bộ:</label></td>
+                <td><textarea name="goal"></textarea></td>
+            </tr>
+            <tr>
+                <td><label for="">chương trình sự kiện mong muốn tham gia:</label></td>
+                <td><input type="checkbox" name="networking_event" value="networking_event">,networking</input>
+                    <input type="checkbox" name="workshop" value="workshop">workshops</input>
+                    <input type="checkbox" name="webinar" value="webinar">hội thảo</input>
+                </select></td>
+            </tr>
+            <tr>
+                <td><label for="">đăng ký nhận bản tin:</label></td>
+                <td><input type="checkbox" name="newsletter">có</td>
+            </tr>
+            <tr>
+                <td><input type="submit" value="đăng ký hội viên"></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
